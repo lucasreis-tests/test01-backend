@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test01-backend
+  description: frist test example backend in nest js
+  annotations:
+    github.com/project-slug: lucasreis-tests/test01-backend
+spec:
+  type: service
+  lifecycle: production
+  owner: user:default/guest
